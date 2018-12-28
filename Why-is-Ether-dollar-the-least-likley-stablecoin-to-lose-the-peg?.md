@@ -2,7 +2,7 @@ Assets and money are both stores of value. Those who intend to maximize their pr
 
 The most significant risk for collateral based stablecoins is their collateral losing value to the extent that it is worth less than the loan. Ether Bank’s monetary policy maximizes the collaterals deposited by loan receivers to minimize this risk.
 
-The loans in Ether Bank are completely free and clients pay no interest. There is also no time limit for paying back the loan and clients can settle their loans whenever they want to. The only requirement for receiving a loan is providing enough Ethers as collateral. This approach creates a huge demand in those who own Ethers and can provide them as collateral to receive free loans.
+The loans in Ether Bank are completely free and clients pay no interest. There is also no time limit for paying back the loan and clients can settle their loans whenever they want to. The only requirement for receiving a loan is providing enough Ethers as collateral. This approach creates a huge demand in those who own Ether and can provide them as collateral to receive free loans.
 
 But the loans are limited in Ether Bank, because, every time the demand for receiving free loans from Ether Bank exceeds the demand for holding Ether dollars, the price of Ether dollars falls and the peg breaks.
 
